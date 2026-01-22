@@ -16,5 +16,5 @@ It demonstrates data cleaning, feature engineering, and a simple Linear Regressi
 - Visualized key features with boxplots
 
 ## Notes
-- RMSE is large (~$4 million) because house prices are in the millions.
+- RMSE is large ~$4 million because house prices are in the millions.
 - Linear Regression is used as a basic model, more advanced models (Random Forest, XGBoost) can improve predictions.
